@@ -1,2 +1,3 @@
 # sandbox
-GitHub Practise Repo
+GitHub Practice Repo
+This repositary is for learning and practicing GitHub basics
